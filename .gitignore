@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+*_cleaned_*.xlsx
+*_validation_*.xlsx
+
